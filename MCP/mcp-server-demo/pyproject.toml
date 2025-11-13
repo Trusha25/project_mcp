@@ -1,0 +1,27 @@
+[project]
+name = "mcp-server-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiomysql>=0.3.2",
+    "flask>=3.1.2",
+    "langchain>=0.2.0",
+    "langchain-core>=0.2.0",
+    "langchain-mcp-adapters>=0.1.12",
+    "langchain-mistralai>=1.0.1",
+    "langgraph>=1.0.2",
+    "langgraph-checkpoint-mysql[aiomysql,pymysql]>=2.0.17",
+    "mcp-use>=1.4.0",
+    "mcp[cli]>=1.20.0",
+    "mistralai>=1.9.11",
+    "mysql>=0.0.3",
+    "mysql-mcp-server>=0.2.2",
+    "nest-asyncio>=1.6.0",
+    "pydantic>=2.11.10",
+    "pymysql>=1.1.2",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "streamlit>=1.51.0",
+]

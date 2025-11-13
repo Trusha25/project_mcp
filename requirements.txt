@@ -1,0 +1,17 @@
+flask
+python-dotenv
+langchain
+langchain_mistralai
+mcp-use
+requests
+mysql-connector-python
+pydantic
+mcp
+uv
+aiohttp
+pydantic-core
+pydantic
+pytest
+nest-asyncio
+streamlit
+mcp[cli]
